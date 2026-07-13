@@ -5,8 +5,8 @@
     "site": "https://novelasligeras.net",
     "lang": "Español",
     "version": "1.1.2",
-    "url": "https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/src/plugins/spanish/NOVA.js",
-    "iconUrl": "https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/icons/nova.png"
+    "url": "https://raw.githubusercontent.com/octx99/LNreader-Esp/main/src/plugins/spanish/NOVA.js",
+    "iconUrl": "https://raw.githubusercontent.com/octx99/LNreader-Esp/main/icons/nova.png"
   },
   {
     "id": "skynovels",
@@ -14,7 +14,7 @@
     "site": "https://www.skynovels.net/",
     "lang": "Español",
     "version": "1.1.0",
-    "url": "https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/src/plugins/spanish/skynovels.js",
-    "iconUrl": "https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/icons/skynovels.png"
+    "url": "https://raw.githubusercontent.com/octx99/LNreader-Esp/main/src/plugins/spanish/skynovels.js",
+    "iconUrl": "https://raw.githubusercontent.com/octx99/LNreader-Esp/main/icons/skynovels.png"
   }
 ]
